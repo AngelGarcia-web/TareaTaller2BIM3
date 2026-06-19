@@ -1,0 +1,16 @@
+{
+  "name": "tarea-2-taller-bim-3",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types index.ts"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/prompt-sync": "^4.2.3",
+    "typescript": "^6.0.3"
+  }
+}
